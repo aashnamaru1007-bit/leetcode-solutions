@@ -1,2 +1,18 @@
-# leetcode-solutions
-A collection of LeetCode questions to ace the coding interview! - Created using [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
+# LeetCode Solutions
+
+My accepted LeetCode solutions in Java, pushed automatically by the LeetHub v2 Chrome extension whenever a submission is accepted.
+
+> For topic-wise practice from my DSA learning journey (Striver's A2Z sheet, Pepcoding and more), see [DSA-practice](https://github.com/aashnamaru1007-bit/DSA-practice).
+
+## How this repo is organized
+
+Each problem gets its own folder named `<problem-number>-<problem-name>`, containing:
+- the solution file (`.java`)
+- a `README.md` with the problem statement, added by LeetHub
+
+The commit message for each problem records its runtime and memory percentile.
+
+## Profile
+
+- LeetCode: [aashna_maru](https://leetcode.com/u/aashna_maru/)
+- Language: Java
