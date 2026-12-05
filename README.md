@@ -16,3 +16,11 @@ The commit message for each problem records its runtime and memory percentile.
 
 - LeetCode: [aashna_maru](https://leetcode.com/u/aashna_maru/)
 - Language: Java
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [0485-max-consecutive-ones](https://github.com/aashnamaru1007-bit/leetcode-solutions/tree/master/0485-max-consecutive-ones) |
+<!---LeetCode Topics End-->
