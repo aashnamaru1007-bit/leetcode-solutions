@@ -22,5 +22,14 @@ The commit message for each problem records its runtime and memory percentile.
 ## Array
 |  |
 | ------- |
+| [0189-rotate-array](https://github.com/aashnamaru1007-bit/leetcode-solutions/tree/master/0189-rotate-array) |
 | [0485-max-consecutive-ones](https://github.com/aashnamaru1007-bit/leetcode-solutions/tree/master/0485-max-consecutive-ones) |
+## Math
+|  |
+| ------- |
+| [0189-rotate-array](https://github.com/aashnamaru1007-bit/leetcode-solutions/tree/master/0189-rotate-array) |
+## Two Pointers
+|  |
+| ------- |
+| [0189-rotate-array](https://github.com/aashnamaru1007-bit/leetcode-solutions/tree/master/0189-rotate-array) |
 <!---LeetCode Topics End-->
