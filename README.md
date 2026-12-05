@@ -22,6 +22,7 @@ The commit message for each problem records its runtime and memory percentile.
 ## Array
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/aashnamaru1007-bit/leetcode-solutions/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/aashnamaru1007-bit/leetcode-solutions/tree/master/0189-rotate-array) |
 | [0485-max-consecutive-ones](https://github.com/aashnamaru1007-bit/leetcode-solutions/tree/master/0485-max-consecutive-ones) |
 ## Math
@@ -32,4 +33,24 @@ The commit message for each problem records its runtime and memory percentile.
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/aashnamaru1007-bit/leetcode-solutions/tree/master/0189-rotate-array) |
+## Hash Table
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/aashnamaru1007-bit/leetcode-solutions/tree/master/0169-majority-element) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/aashnamaru1007-bit/leetcode-solutions/tree/master/0169-majority-element) |
+## Sorting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/aashnamaru1007-bit/leetcode-solutions/tree/master/0169-majority-element) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/aashnamaru1007-bit/leetcode-solutions/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/aashnamaru1007-bit/leetcode-solutions/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
