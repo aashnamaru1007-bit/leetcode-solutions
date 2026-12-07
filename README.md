@@ -25,6 +25,7 @@ The commit message for each problem records its runtime and memory percentile.
 | [0169-majority-element](https://github.com/aashnamaru1007-bit/leetcode-solutions/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/aashnamaru1007-bit/leetcode-solutions/tree/master/0189-rotate-array) |
 | [0485-max-consecutive-ones](https://github.com/aashnamaru1007-bit/leetcode-solutions/tree/master/0485-max-consecutive-ones) |
+| [2149-rearrange-array-elements-by-sign](https://github.com/aashnamaru1007-bit/leetcode-solutions/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Math
 |  |
 | ------- |
@@ -33,6 +34,7 @@ The commit message for each problem records its runtime and memory percentile.
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/aashnamaru1007-bit/leetcode-solutions/tree/master/0189-rotate-array) |
+| [2149-rearrange-array-elements-by-sign](https://github.com/aashnamaru1007-bit/leetcode-solutions/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Hash Table
 |  |
 | ------- |
@@ -53,4 +55,8 @@ The commit message for each problem records its runtime and memory percentile.
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/aashnamaru1007-bit/leetcode-solutions/tree/master/0169-majority-element) |
+## Simulation
+|  |
+| ------- |
+| [2149-rearrange-array-elements-by-sign](https://github.com/aashnamaru1007-bit/leetcode-solutions/tree/master/2149-rearrange-array-elements-by-sign) |
 <!---LeetCode Topics End-->
